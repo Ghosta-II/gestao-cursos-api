@@ -6,7 +6,7 @@ API RESTful desenvolvida em **Java 21 com Spring Boot**, voltada ao gerenciament
 
 Sistema completo com **15 endpoints**, **3 entidades JPA** relacionadas entre si, integração com **PostgreSQL** e documentação interativa via **Swagger**.
 
-O desenvolvimento foi realizado de forma majoritariamente individual — estudei Java e Spring Boot do zero através de um curso na Udemy e apliquei o conteúdo diretamente na construção do projeto.
+Aprendi Java e Spring Boot durante o desenvolvimento deste projeto.
 
 ## Tecnologias Utilizadas
 
@@ -70,7 +70,7 @@ Cada entidade possui CRUD completo:
 
 2. Configure o PostgreSQL local (banco: `gestao_cursos`)
 
-3. Ajuste as credenciais em `application.properties`
+3. Defina a variável de ambiente `DB_PASSWORD` com a senha do seu PostgreSQL
 
 4. Execute:
 
